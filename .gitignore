@@ -1,0 +1,6 @@
+*
+!*/
+!*.gp
+!*.cpp
+!*.hpp
+!.gitignore
